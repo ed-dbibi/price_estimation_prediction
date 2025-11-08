@@ -1,0 +1,5 @@
+# .gitignore
+venv/
+keys/
+*.json
+__pycache__/
